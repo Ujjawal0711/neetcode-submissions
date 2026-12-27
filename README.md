@@ -14,7 +14,7 @@ Problems are filed into their **NeetCode 150 topic**, using NeetCode's own names
 
 ## 📊 Progress
 
-**16 / 150 NeetCode problems** (+1 extra) · **20 solutions** — 🟢 Easy · 6   🟡 Medium · 11   🔴 Hard · 0
+**16 / 150 NeetCode problems** (+2 extra) · **21 solutions** — 🟢 Easy · 7   🟡 Medium · 11   🔴 Hard · 0
 
 ### 🗃️ Arrays & Hashing — 9
 
@@ -50,13 +50,14 @@ Problems are filed into their **NeetCode 150 topic**, using NeetCode's own names
 | 3 | Longest Substring Without Repeating | 🟡 Medium | Window + set, shrink past duplicate | O(n) | O(min(n,m)) | [link](Data%20Structures%20%26%20Algorithms/Sliding%20Window/longest-substring-without-duplicates/submission-2.py) |
 | 424 | Longest Repeating Char Replacement | 🟡 Medium | Window valid while `len - maxfreq ≤ k` | O(n) | O(1) | [link](Data%20Structures%20%26%20Algorithms/Sliding%20Window/longest-repeating-substring-with-replacement/submission-2.py) |
 
-### ➕ Extras — 1
+### ➕ Extras — 2
 
 <sub>Problems outside the NeetCode 150 list.</sub>
 
 | LC | Problem | Difficulty | Approach | Time | Space | Solution |
 |:---:|---------|:---:|----------|------|-------|----------|
 | — | Max Product of Two Digits | 🟢 Easy | Sort digits, take top two | O(d log d)† | O(d) | [link](Data%20Structures%20%26%20Algorithms/Extras/max-product-of-two-digits/submission-0.py) |
+| 392 | Is Subsequence | 🟢 Easy | One pass over t, pointer into s | O(n) | O(1) | [link](Data%20Structures%20%26%20Algorithms/Extras/is-subsequence/submission-1.py) |
 
 <sub>\* Board is always 9×9, so the work is constant by definition.<br>† d = digit count (≤ 10), so effectively O(1).</sub>
 
